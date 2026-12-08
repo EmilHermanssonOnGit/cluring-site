@@ -43,12 +43,12 @@
   <section class="hero">
     <div class="hero-media">
       <video id="adventure-loop" data-loop muted loop playsinline preload="metadata" poster="../assets/img/adventure-poster.jpg" aria-hidden="true">
-        <source src="../assets/video/adventure-loop-1440.webm" type="video/webm" media="(min-width: 1800px)">
         <source src="../assets/video/adventure-loop-1440.mp4" type="video/mp4" media="(min-width: 1800px)">
-        <source src="../assets/video/adventure-loop-1080.webm" type="video/webm" media="(min-width: 900px)">
         <source src="../assets/video/adventure-loop-1080.mp4" type="video/mp4" media="(min-width: 900px)">
-        <source src="../assets/video/adventure-loop-720.webm" type="video/webm">
         <source src="../assets/video/adventure-loop-720.mp4" type="video/mp4">
+        <source src="../assets/video/adventure-loop-1440.webm" type="video/webm" media="(min-width: 1800px)">
+        <source src="../assets/video/adventure-loop-1080.webm" type="video/webm" media="(min-width: 900px)">
+        <source src="../assets/video/adventure-loop-720.webm" type="video/webm">
       </video>
     </div>
     <div class="hero-label">
@@ -101,14 +101,23 @@
     <h2 class="kicker" id="far-h">Further out</h2>
     <div class="far-frame">
       <video id="far-loop" data-loop muted loop playsinline preload="none" poster="../assets/img/observatory-poster.jpg" aria-hidden="true">
-        <source src="../assets/video/reveal-1440.webm" type="video/webm" media="(min-width: 1800px)">
         <source src="../assets/video/reveal-1440.mp4" type="video/mp4" media="(min-width: 1800px)">
-        <source src="../assets/video/reveal.webm" type="video/webm" media="(min-width: 900px)">
         <source src="../assets/video/reveal.mp4" type="video/mp4" media="(min-width: 900px)">
-        <source src="../assets/video/reveal-720.webm" type="video/webm">
         <source src="../assets/video/reveal-720.mp4" type="video/mp4">
+        <source src="../assets/video/reveal-1440.webm" type="video/webm" media="(min-width: 1800px)">
+        <source src="../assets/video/reveal.webm" type="video/webm" media="(min-width: 900px)">
+        <source src="../assets/video/reveal-720.webm" type="video/webm">
       </video>
       <button class="vid-ctl" type="button" data-pause-for="far-loop" aria-label="Pause the video" hidden></button>
+    </div>
+  </section>
+  <section class="sec wrap film" aria-labelledby="film-h">
+    <h2 class="kicker" id="film-h">Watch</h2>
+    <div class="film-frame">
+      <video controls playsinline preload="none" poster="../assets/img/adventure-poster.jpg" aria-label="The island, a silent film of about a minute and a half">
+        <source src="../assets/video/adventure-loop-1080.mp4" type="video/mp4" media="(min-width: 900px)">
+        <source src="../assets/video/adventure-loop-720.mp4" type="video/mp4">
+      </video>
     </div>
   </section>
 </main>

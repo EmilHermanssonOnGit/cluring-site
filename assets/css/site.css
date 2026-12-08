@@ -337,6 +337,10 @@ html[data-page="home"], html[data-page="home"] body { height: 100%; overflow: hi
   position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 14px; background: #000;
   box-shadow: 0 0 0 1px rgba(220, 226, 240, .06), 0 40px 90px -40px rgba(0, 0, 0, .8), 0 0 160px -60px rgba(226, 182, 110, .22);
 }
+.film { padding-bottom: clamp(4rem, 8vw, 8rem); }
+.film .kicker { margin-bottom: 1.1rem; }
+.film-frame { border-radius: 14px; overflow: hidden; background: #05070c; box-shadow: 0 30px 80px -40px rgba(0, 0, 0, .8); }
+.film-frame video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #05070c; }
 .far-frame video { width: 100%; height: 100%; object-fit: cover; }
 .far-frame .vid-ctl { position: absolute; right: 16px; bottom: 14px; }
 
