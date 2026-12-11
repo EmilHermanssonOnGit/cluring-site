@@ -42,7 +42,14 @@
 <main id="main" class="split">
   <h1 class="vh">Cluring: two untitled games, coming 2027</h1>
   <a class="side side-l" href="racing/">
-    <span class="side-media racing-art" aria-hidden="true"></span>
+    <span class="side-media">
+      <video id="front-racing-loop" data-loop muted loop playsinline preload="metadata" poster="assets/img/racing-hero_drive-poster.jpg" aria-hidden="true">
+        <source src="assets/video/racing-hero_drive-1080.mp4" type="video/mp4" media="(min-width: 900px)">
+        <source src="assets/video/racing-hero_drive-720.mp4" type="video/mp4">
+        <source src="assets/video/racing-hero_drive-1080.webm" type="video/webm" media="(min-width: 900px)">
+        <source src="assets/video/racing-hero_drive-720.webm" type="video/webm">
+      </video>
+    </span>
     <span class="side-label">
       <span class="untitled">untitled</span>
       <span class="side-name">Nostalgic racing game</span>
@@ -67,6 +74,7 @@
     </span>
   </a>
   <span class="seam" aria-hidden="true"></span>
+  <button class="vid-ctl vid-ctl-l" type="button" data-pause-for="front-racing-loop" aria-label="Pause the racing video" hidden></button>
   <button class="vid-ctl" type="button" data-pause-for="front-loop" aria-label="Pause the video" hidden></button>
 </main>
 
