@@ -413,3 +413,9 @@ html[data-page="home"], html[data-page="home"] body { height: 100%; overflow: hi
   .foot-right { align-items: flex-start; }
   .foot-icons { display: flex; margin: 0 0 0 -8px; }
 }
+
+/* The racing page: its words under the hero. */
+.intro { padding-bottom: 0; }
+.intro .kicker { margin-bottom: 0; }
+.intro .prose { max-width: 44rem; }
+.split .vid-ctl-l { right: auto; left: var(--gutter); }

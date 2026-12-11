@@ -7,13 +7,13 @@
 <meta name="color-scheme" content="dark">
 
 <title>Nostalgic racing game (untitled) · Cluring</title>
-<meta name="description" content="An untitled nostalgic racing game from Cluring. Pictures come later. Coming 2027.">
+<meta name="description" content="An untitled nostalgic racing game from Cluring: street racing through a wet city at night. Coming 2027.">
 <link rel="canonical" href="https://emilhermanssonongit.github.io/cluring-site/racing/">
 <meta property="og:title" content="Nostalgic racing game (untitled) · Cluring">
-<meta property="og:description" content="An untitled nostalgic racing game from Cluring. Pictures come later. Coming 2027.">
+<meta property="og:description" content="An untitled nostalgic racing game from Cluring: street racing through a wet city at night. Coming 2027.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://emilhermanssonongit.github.io/cluring-site/racing/">
-<meta property="og:image" content="https://emilhermanssonongit.github.io/cluring-site/assets/img/share.jpg">
+<meta property="og:image" content="https://emilhermanssonongit.github.io/cluring-site/assets/img/racing-hero_drive-poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,15 +40,88 @@
 </header>
 
 <main id="main">
-  <section class="hero hero-racing">
-    <div class="hero-media racing-art" aria-hidden="true"></div>
+  <section class="hero">
+    <div class="hero-media">
+      <video id="racing-loop" data-loop muted loop playsinline preload="metadata" poster="../assets/img/racing-hero_drive-poster.jpg" aria-hidden="true">
+        <source src="../assets/video/racing-hero_drive-1080.mp4" type="video/mp4" media="(min-width: 900px)">
+        <source src="../assets/video/racing-hero_drive-720.mp4" type="video/mp4">
+        <source src="../assets/video/racing-hero_drive-1080.webm" type="video/webm" media="(min-width: 900px)">
+        <source src="../assets/video/racing-hero_drive-720.webm" type="video/webm">
+      </video>
+    </div>
     <div class="hero-label">
       <p class="untitled">untitled</p>
       <h1 class="g-title">Nostalgic racing game</h1>
-      <p class="hero-line">2027. Pictures come later, when there is something worth showing.</p>
+      <p class="hero-line">Street racing through a wet city at night. 2027.</p>
       <div class="hero-row">
         <a class="btn solid" href="../coming-soon/">Wishlist on Steam</a>
       </div>
+    </div>
+    <button class="vid-ctl" type="button" data-pause-for="racing-loop" aria-label="Pause the video" hidden></button>
+  </section>
+
+  <section class="sec wrap intro" aria-labelledby="intro-h">
+    <h2 class="kicker" id="intro-h">The game</h2>
+    <div class="prose">
+      <p>A small, dense city after dark: rain on the asphalt, shop fronts and towers reflected in the road, and the whole night to drive it. It is made for anyone who remembers the street racers of the mid-2000s, the ones we played until the discs gave up, and it is built at the detail of a game made today.</p>
+      <p>Driving comes first. The cars turn in quickly and still feel heavy, and the camera moves with the speed. Between drives there is the garage, where the car is yours to paint, fit out and tune. Every car is our own design.</p>
+      <p>Everything here is captured from the game as it is now, in development.</p>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-label="Pictures">
+<div class="gallery" data-gallery>
+  <div class="g-stage">
+    <div class="g-view">
+      <div class="g-layer is-on"><img class="g-back" src="../assets/img/r/street_front_shopfront_m.jpg" alt="" aria-hidden="true"><img class="g-img" src="../assets/img/r/street_front_shopfront_m.jpg" srcset="../assets/img/r/street_front_shopfront_m.jpg 1600w, ../assets/img/r/street_front_shopfront.jpg 1920w" sizes="(min-width: 1800px) 1600px, 92vw" alt="The blue coupe outside a pink-lit diner on a wet street at night"></div>
+      <div class="g-layer" aria-hidden="true"><img class="g-back" alt=""><img class="g-img" alt=""></div>
+    </div>
+    <button class="g-step g-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg></button>
+    <button class="g-step g-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+    <p class="g-count" aria-live="polite"><span>1</span> / 14</p>
+  </div>
+  <ul class="g-thumbs" aria-label="Pictures">
+    <li><button type="button" aria-pressed="true" aria-label="Picture 1: The blue coupe outside a pink-lit diner on a wet street at night" data-mid="../assets/img/r/street_front_shopfront_m.jpg" data-srcset="../assets/img/r/street_front_shopfront_m.jpg 1600w, ../assets/img/r/street_front_shopfront.jpg 1920w" data-alt="The blue coupe outside a pink-lit diner on a wet street at night" data-fit="cover"><img src="../assets/img/r/street_front_shopfront_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 2: Driving toward a red-brick hall and the lit downtown skyline" data-mid="../assets/img/r/street_chase_skyline_m.jpg" data-srcset="../assets/img/r/street_chase_skyline_m.jpg 1600w, ../assets/img/r/street_chase_skyline.jpg 1920w" data-alt="Driving toward a red-brick hall and the lit downtown skyline" data-fit="cover"><img src="../assets/img/r/street_chase_skyline_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 3: A low view of the coupe in a stone plaza, towers and a blue light beam behind" data-mid="../assets/img/r/street_low_front_plaza_m.jpg" data-srcset="../assets/img/r/street_low_front_plaza_m.jpg 1600w, ../assets/img/r/street_low_front_plaza.jpg 1920w" data-alt="A low view of the coupe in a stone plaza, towers and a blue light beam behind" data-fit="cover"><img src="../assets/img/r/street_low_front_plaza_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 4: A canyon of brick buildings leading to a glass tower" data-mid="../assets/img/r/street_chase_brick_street_m.jpg" data-srcset="../assets/img/r/street_chase_brick_street_m.jpg 1600w, ../assets/img/r/street_chase_brick_street.jpg 1920w" data-alt="A canyon of brick buildings leading to a glass tower" data-fit="cover"><img src="../assets/img/r/street_chase_brick_street_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 5: The coupe beside a lit glass pavilion and a hedge-lined square" data-mid="../assets/img/r/street_front_pavilion_m.jpg" data-srcset="../assets/img/r/street_front_pavilion_m.jpg 1600w, ../assets/img/r/street_front_pavilion.jpg 1920w" data-alt="The coupe beside a lit glass pavilion and a hedge-lined square" data-fit="cover"><img src="../assets/img/r/street_front_pavilion_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 6: The coupe from behind on a wet street of striped-awning shops" data-mid="../assets/img/r/street_rear_shops_m.jpg" data-srcset="../assets/img/r/street_rear_shops_m.jpg 1600w, ../assets/img/r/street_rear_shops.jpg 1920w" data-alt="The coupe from behind on a wet street of striped-awning shops" data-fit="cover"><img src="../assets/img/r/street_rear_shops_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 7: The coupe side-on in front of lit corner shops and wide steps" data-mid="../assets/img/r/street_side_shops_m.jpg" data-srcset="../assets/img/r/street_side_shops_m.jpg 1600w, ../assets/img/r/street_side_shops.jpg 1920w" data-alt="The coupe side-on in front of lit corner shops and wide steps" data-fit="cover"><img src="../assets/img/r/street_side_shops_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 8: Driving into a downtown of lit glass towers" data-mid="../assets/img/r/street_chase_towers_m.jpg" data-srcset="../assets/img/r/street_chase_towers_m.jpg 1600w, ../assets/img/r/street_chase_towers.jpg 1920w" data-alt="Driving into a downtown of lit glass towers" data-fit="cover"><img src="../assets/img/r/street_chase_towers_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 9: The coupe in the garage among stacked tyres, its underglow on" data-mid="../assets/img/r/garage_overview_m.jpg" data-srcset="../assets/img/r/garage_overview_m.jpg 1600w, ../assets/img/r/garage_overview.jpg 1920w" data-alt="The coupe in the garage among stacked tyres, its underglow on" data-fit="cover"><img src="../assets/img/r/garage_overview_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 10: A low front view in the garage: halo headlights and green underglow" data-mid="../assets/img/r/garage_low_front_m.jpg" data-srcset="../assets/img/r/garage_low_front_m.jpg 1600w, ../assets/img/r/garage_low_front.jpg 1920w" data-alt="A low front view in the garage: halo headlights and green underglow" data-fit="cover"><img src="../assets/img/r/garage_low_front_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 11: The coupe&#x27;s taillights and exhaust in the garage" data-mid="../assets/img/r/garage_low_rear_m.jpg" data-srcset="../assets/img/r/garage_low_rear_m.jpg 1600w, ../assets/img/r/garage_low_rear.jpg 1920w" data-alt="The coupe&#x27;s taillights and exhaust in the garage" data-fit="cover"><img src="../assets/img/r/garage_low_rear_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 12: The coupe side-on in the garage" data-mid="../assets/img/r/garage_side_m.jpg" data-srcset="../assets/img/r/garage_side_m.jpg 1600w, ../assets/img/r/garage_side.jpg 1920w" data-alt="The coupe side-on in the garage" data-fit="cover"><img src="../assets/img/r/garage_side_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 13: The full city map, with your position on Hall Street" data-mid="../assets/img/r/map_full_map_m.jpg" data-srcset="../assets/img/r/map_full_map_m.jpg 1600w, ../assets/img/r/map_full_map.jpg 1920w" data-alt="The full city map, with your position on Hall Street" data-fit="cover"><img src="../assets/img/r/map_full_map_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Picture 14: The city&#x27;s square and towers at night, seen from above" data-mid="../assets/img/r/map_city_from_above_m.jpg" data-srcset="../assets/img/r/map_city_from_above_m.jpg 1600w, ../assets/img/r/map_city_from_above.jpg 1920w" data-alt="The city&#x27;s square and towers at night, seen from above" data-fit="cover"><img src="../assets/img/r/map_city_from_above_t.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"></button></li>
+  </ul>
+</div>
+  </section>
+
+  <section class="sec wrap far" aria-labelledby="map-h">
+    <h2 class="kicker" id="map-h">The city</h2>
+    <div class="far-frame">
+      <video id="map-loop" data-loop muted loop playsinline preload="none" poster="../assets/img/racing-map_zoom-poster.jpg" aria-hidden="true">
+        <source src="../assets/video/racing-map_zoom-1080.mp4" type="video/mp4" media="(min-width: 900px)">
+        <source src="../assets/video/racing-map_zoom-720.mp4" type="video/mp4">
+        <source src="../assets/video/racing-map_zoom-1080.webm" type="video/webm" media="(min-width: 900px)">
+        <source src="../assets/video/racing-map_zoom-720.webm" type="video/webm">
+      </video>
+      <button class="vid-ctl" type="button" data-pause-for="map-loop" aria-label="Pause the video" hidden></button>
+    </div>
+  </section>
+
+  <section class="sec wrap far" aria-labelledby="garage-h">
+    <h2 class="kicker" id="garage-h">The garage</h2>
+    <div class="far-frame">
+      <video id="garage-loop" data-loop muted loop playsinline preload="none" poster="../assets/img/racing-garage_orbit-poster.jpg" aria-hidden="true">
+        <source src="../assets/video/racing-garage_orbit-1080.mp4" type="video/mp4" media="(min-width: 900px)">
+        <source src="../assets/video/racing-garage_orbit-720.mp4" type="video/mp4">
+        <source src="../assets/video/racing-garage_orbit-1080.webm" type="video/webm" media="(min-width: 900px)">
+        <source src="../assets/video/racing-garage_orbit-720.webm" type="video/webm">
+      </video>
+      <button class="vid-ctl" type="button" data-pause-for="garage-loop" aria-label="Pause the video" hidden></button>
     </div>
   </section>
 </main>
