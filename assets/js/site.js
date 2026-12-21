@@ -99,3 +99,18 @@
     });
   });
 })();
+
+// Under construction: show the notice once per visit (sessionStorage, no cookies); the tag opens it again.
+(function () {
+  "use strict";
+  var dialog = document.getElementById("wip");
+  if (!dialog || typeof dialog.showModal !== "function") { return; }
+  var key = "cluring-wip-seen";
+  function open() { if (!dialog.open) { dialog.showModal(); } }
+  var seen = false;
+  try { seen = sessionStorage.getItem(key) === "1"; } catch (e) { /* storage blocked: show it */ }
+  if (!seen) { open(); }
+  dialog.addEventListener("close", function () { try { sessionStorage.setItem(key, "1"); } catch (e) { /* fine */ } });
+  dialog.addEventListener("click", function (e) { if (e.target === dialog) { dialog.close(); } });
+  document.querySelectorAll("[data-wip-open]").forEach(function (b) { b.addEventListener("click", open); });
+})();
